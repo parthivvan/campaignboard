@@ -1,0 +1,8 @@
+export const mockCampaigns = [
+  { id: 1, name: 'Summer Loyalty Boost', status: 'Active', channel: 'Email', type: 'Loyalty', audience: 'Gold Members', startDate: '2025-06-01', endDate: '2025-06-30', priority: 1, impressions: 45200, clicks: 8100, conversions: 1230, openRate: 31.2, budget: 50000 },
+  { id: 2, name: 'Monsoon SMS Blast', status: 'Active', channel: 'SMS', type: 'Campaign', audience: 'All Customers', startDate: '2025-07-01', endDate: '2025-07-15', priority: 2, impressions: 120000, clicks: 3400, conversions: 890, openRate: 12.4, budget: 20000 },
+  { id: 3, name: 'Birthday Reward Push', status: 'Draft', channel: 'Push', type: 'Loyalty', audience: 'Birthday Segment', startDate: '2025-08-01', endDate: '2025-08-31', priority: 3, impressions: 0, clicks: 0, conversions: 0, openRate: 0, budget: 15000 },
+  { id: 4, name: 'Clearance Sale Email', status: 'Paused', channel: 'Email', type: 'Campaign', audience: 'Inactive Users', startDate: '2025-05-10', endDate: '2025-05-20', priority: 4, impressions: 22000, clicks: 1800, conversions: 310, openRate: 19.5, budget: 10000 },
+  { id: 5, name: 'Referral Program Launch', status: 'Completed', channel: 'Email', type: 'Referral', audience: 'Premium Tier', startDate: '2025-04-01', endDate: '2025-04-30', priority: 5, impressions: 38000, clicks: 9200, conversions: 2100, openRate: 38.7, budget: 35000 },
+  { id: 6, name: 'Weekend Flash SMS', status: 'Active', channel: 'SMS', type: 'Campaign', audience: 'All Customers', startDate: '2025-07-05', endDate: '2025-07-07', priority: 6, impressions: 85000, clicks: 4100, conversions: 720, openRate: 14.1, budget: 8000 }
+]
